@@ -16,6 +16,7 @@
 - Interactive what-if simulator for illustrative contribution scenarios
 - Investor-context form that adjusts transparent analytical target allocations
 - Device-local demo sign-in/profile flow with display name, optional email, goal, and clear-data sign-out
+- Browser-local data export and clear-data controls for the deployed demo
 - Responsive, accessibility-conscious fintech UI with source freshness and provenance visible throughout
 - Explicit provider status and a strict no-scraping/no-passwords/no-OTP policy
 
